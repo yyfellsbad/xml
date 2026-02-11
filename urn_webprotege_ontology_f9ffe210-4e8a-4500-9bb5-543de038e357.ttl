@@ -1,0 +1,287 @@
+@prefix : <urn:webprotege:ontology:f9ffe210-4e8a-4500-9bb5-543de038e357#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <urn:webprotege:ontology:f9ffe210-4e8a-4500-9bb5-543de038e357> .
+
+<urn:webprotege:ontology:f9ffe210-4e8a-4500-9bb5-543de038e357> rdf:type owl:Ontology .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://webprotege.stanford.edu/R7zNFG9N5f3FI12g7S8OGh0
+<http://webprotege.stanford.edu/R7zNFG9N5f3FI12g7S8OGh0> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "可能关联"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R892HqukIZu3evoAhesUTIJ
+<http://webprotege.stanford.edu/R892HqukIZu3evoAhesUTIJ> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "遵守"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R9btRvGQmHE5Y07hjZwALE0
+<http://webprotege.stanford.edu/R9btRvGQmHE5Y07hjZwALE0> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "约束"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RB5VEKwummxgUPRG2y0LVWh
+<http://webprotege.stanford.edu/RB5VEKwummxgUPRG2y0LVWh> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "可能影响"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RB82vJZEHAqu1JSBpgdUcYa
+<http://webprotege.stanford.edu/RB82vJZEHAqu1JSBpgdUcYa> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "可能排放"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RB9OeQnYTDrKrwKf4jHnCAr
+<http://webprotege.stanford.edu/RB9OeQnYTDrKrwKf4jHnCAr> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "关联"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RBFT8N7EBMZfQUmVTTSFjde
+<http://webprotege.stanford.edu/RBFT8N7EBMZfQUmVTTSFjde> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "规定排放量"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV
+<http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "属于"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv
+<http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "包含"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RCdGJMK1sweRE0wZoibdEXo
+<http://webprotege.stanford.edu/RCdGJMK1sweRE0wZoibdEXo> rdf:type owl:ObjectProperty ;
+                                                         rdfs:label "受到监控"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RLosx2yK4mWFoR6YuMK5qz
+<http://webprotege.stanford.edu/RLosx2yK4mWFoR6YuMK5qz> rdf:type owl:ObjectProperty ;
+                                                        rdfs:label "可能超限"@zh-cn .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv
+<http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RB9OeQnYTDrKrwKf4jHnCAr> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RW65MpQlHeMfsRDsslL7NE>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RB9OeQnYTDrKrwKf4jHnCAr> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/R93Hz3PRn7TZNO0kgBlTxCn>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/R9zRz9AKtM4Mwy3Hoeal9XM>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RBiF0f3LTgqjhpnf4XDyfEY>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RM8lJ03jAIVZ1wAVDcdan5>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCdGJMK1sweRE0wZoibdEXo> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/R7O6NluAStD5NZKa0SoEqN6>
+                                                                         ] ;
+                                                         rdfs:label "新污染物"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R7O6NluAStD5NZKa0SoEqN6
+<http://webprotege.stanford.edu/R7O6NluAStD5NZKa0SoEqN6> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/R7zNFG9N5f3FI12g7S8OGh0> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/R7aTqb8MCFqbrozpN3FcN2X>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RC5ntgGa3jRJ8p1U7r9KcN9>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RDrr0q2WS28hmdHuKChu3kW>
+                                                                         ] ,
+                                                                         [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RLosx2yK4mWFoR6YuMK5qz> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RW65MpQlHeMfsRDsslL7NE>
+                                                                         ] ;
+                                                         rdfs:label "环境监测数据"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R7aTqb8MCFqbrozpN3FcN2X
+<http://webprotege.stanford.edu/R7aTqb8MCFqbrozpN3FcN2X> rdf:type owl:Class ;
+                                                         rdfs:label "水质"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R7wiZdLmsnIM2i7VU7sChSp
+<http://webprotege.stanford.edu/R7wiZdLmsnIM2i7VU7sChSp> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RW65MpQlHeMfsRDsslL7NE>
+                                                                         ] ;
+                                                         rdfs:label "其他法律法规"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R8PHhjOefqu3RqvBv9Nb3t1
+<http://webprotege.stanford.edu/R8PHhjOefqu3RqvBv9Nb3t1> rdf:type owl:Class ;
+                                                         rdfs:label "重点管控新污染物清单"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R8XdAajPC1ZMuKsMvGn05hm
+<http://webprotege.stanford.edu/R8XdAajPC1ZMuKsMvGn05hm> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz>
+                                                                         ] ;
+                                                         rdfs:label "医药类企业"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R8dqCUI1QpSAS08CeGnWtQV
+<http://webprotege.stanford.edu/R8dqCUI1QpSAS08CeGnWtQV> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz>
+                                                                         ] ;
+                                                         rdfs:label "化工类企业"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R8qEJGWkdDpffnGOJjvEsnp
+<http://webprotege.stanford.edu/R8qEJGWkdDpffnGOJjvEsnp> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RW65MpQlHeMfsRDsslL7NE>
+                                                                         ] ;
+                                                         rdfs:label "生态环境保护条例"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R93Hz3PRn7TZNO0kgBlTxCn
+<http://webprotege.stanford.edu/R93Hz3PRn7TZNO0kgBlTxCn> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv>
+                                                                         ] ;
+                                                         rdfs:label "其他污染物"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/R9zRz9AKtM4Mwy3Hoeal9XM
+<http://webprotege.stanford.edu/R9zRz9AKtM4Mwy3Hoeal9XM> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv>
+                                                                         ] ;
+                                                         rdfs:label "十溴二苯醚"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RBiF0f3LTgqjhpnf4XDyfEY
+<http://webprotege.stanford.edu/RBiF0f3LTgqjhpnf4XDyfEY> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv>
+                                                                         ] ;
+                                                         rdfs:label "全氟辛酸类"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RC5ntgGa3jRJ8p1U7r9KcN9
+<http://webprotege.stanford.edu/RC5ntgGa3jRJ8p1U7r9KcN9> rdf:type owl:Class ;
+                                                         rdfs:label "污染物种类"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RCGxwKPYQWWTDXWn4wkMxbK
+<http://webprotege.stanford.edu/RCGxwKPYQWWTDXWn4wkMxbK> rdf:type owl:Class ;
+                                                         rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                           owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                           owl:someValuesFrom <http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz>
+                                                                         ] ;
+                                                         rdfs:label "其他企业"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RDrr0q2WS28hmdHuKChu3kW
+<http://webprotege.stanford.edu/RDrr0q2WS28hmdHuKChu3kW> rdf:type owl:Class ;
+                                                         rdfs:label "污染物浓度"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RM8lJ03jAIVZ1wAVDcdan5
+<http://webprotege.stanford.edu/RM8lJ03jAIVZ1wAVDcdan5> rdf:type owl:Class ;
+                                                        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RCASlirRWQZ7bnYkSifnfzV> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv>
+                                                                        ] ;
+                                                        rdfs:label "全氟辛基磺酸类"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RW65MpQlHeMfsRDsslL7NE
+<http://webprotege.stanford.edu/RW65MpQlHeMfsRDsslL7NE> rdf:type owl:Class ;
+                                                        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/R9btRvGQmHE5Y07hjZwALE0> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RBFT8N7EBMZfQUmVTTSFjde> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R7wiZdLmsnIM2i7VU7sChSp>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R8PHhjOefqu3RqvBv9Nb3t1>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R8qEJGWkdDpffnGOJjvEsnp>
+                                                                        ] ;
+                                                        rdfs:label "法律法规"@zh-cn .
+
+
+###  http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz
+<http://webprotege.stanford.edu/RacmtYxZgXFIoc5hn89tsz> rdf:type owl:Class ;
+                                                        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/R892HqukIZu3evoAhesUTIJ> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/RW65MpQlHeMfsRDsslL7NE>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RB5VEKwummxgUPRG2y0LVWh> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R7O6NluAStD5NZKa0SoEqN6>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RB82vJZEHAqu1JSBpgdUcYa> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R7ANQ7IYA4sO4CRdDRiyYWv>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R8XdAajPC1ZMuKsMvGn05hm>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/R8dqCUI1QpSAS08CeGnWtQV>
+                                                                        ] ,
+                                                                        [ rdf:type owl:Restriction ;
+                                                                          owl:onProperty <http://webprotege.stanford.edu/RCRKTbT7ZTojquDlOSTd7Qv> ;
+                                                                          owl:someValuesFrom <http://webprotege.stanford.edu/RCGxwKPYQWWTDXWn4wkMxbK>
+                                                                        ] ;
+                                                        rdfs:label "企业"@zh-cn .
+
+
+###  Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi
